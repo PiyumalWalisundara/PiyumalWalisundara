@@ -1,53 +1,29 @@
-<div align="center">
+# Piyumal Walisundara
 
-# Hi, I'm Piyumal Walisundara 👋
+Self-taught full-stack developer in Sri Lanka, building web apps, mobile apps and hardware projects.
 
-**Self-taught Full-Stack Developer** · Sri Lanka
+## Currently
 
-Building web apps, mobile apps, and IoT projects, and turning ideas into working products.
+- Building client websites and small web tools with **React, Next.js and TypeScript**
+- Learning **React Native** for mobile apps
+- Working with **ESP32** and IoT sensors, from data logging to live dashboards
+- Exploring **machine learning** and AI-assisted tools
 
-[![GitHub](https://img.shields.io/badge/GitHub-PiyumalWalisundara-181717?style=for-the-badge&logo=github)](https://github.com/PiyumalWalisundara)
+## Skills
 
-</div>
+- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS
+- **Backend and data:** Node.js, Python, REST APIs, Supabase
+- **Mobile and hardware:** Android, React Native, ESP32
+- **Tools:** Git, GitHub, Vercel, VS Code
 
----
+## Featured work
 
-## 🚀 About me
-
-- 💻 Full-stack development with **React, Node.js, and Python**
-- 📱 Interested in **mobile app development**, currently learning **React Native**
-- 🔌 Hands-on with **IoT and ESP32** hardware projects
-- 🤖 Exploring **machine learning** and AI-assisted tools
-- 🛠️ Open to freelance web development and automation work
-
-## 🧰 Tech stack
-
-**Languages:** JavaScript · TypeScript · Python · Java · C++
-
-**Frontend:** React · Next.js · HTML · CSS · Tailwind
-
-**Backend:** Node.js · FastAPI · REST APIs · Supabase
-
-**Mobile & Hardware:** Android · React Native · ESP32 · Arduino
-
-**Tools:** Git · GitHub · Vercel · VS Code · Canva
-
-## 📂 Featured work
-
-| Project | What it is |
+| Project | What it does |
 |---|---|
-| [Global Dashboard](https://github.com/PiyumalWalisundara/Global-Dashboard) | Booking app dashboard built with TypeScript |
+| [Global Dashboard](https://github.com/PiyumalWalisundara/Global-Dashboard) | A TypeScript dashboard for managing bookings |
 
-More projects are on the way, including a loan calculator, route optimizer, and math tools.
+Up next: portfolio projects covering a loan calculator, an energy monitor, a route optimizer and a math step-checker.
 
-## 📫 Get in touch
+## Contact
 
-For freelance or collaboration enquiries, open an issue on any of my repositories or reach out through my GitHub profile.
-
----
-
-<div align="center">
-
-⭐ Thanks for visiting! If something here is useful, a star helps a lot.
-
-</div>
+Open to freelance web development and automation work. Reach out through the contact details on my GitHub profile.
